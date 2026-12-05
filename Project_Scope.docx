@@ -1,1 +1,29 @@
+1.Business Objective
+Analyze transportation and logistics shipment performance to identify delivery delays, supplier inefficiencies, route bottlenecks, vehicle utilization issues, transportation cost inefficiencies, and potential shipment risks.
+2. Business Questions
+What is the systemwide OTIF rate and how does it change monthly?
+Which regions or routes have unusually high delivery lead times?
+Which transportation suppliers perform best and worst based on OTIF?
+Which material types are most associated with delivery delays?
+What proportion of vehicles are empty or underloaded?
+Which shipments show abnormal GPS distance compared with straight-line distance?
+How does delivery performance differ between weekdays and weekends, particularly on Wednesdays?
+How does transportation cost per unit change across geographies?
+Which high-volume, low-success areas should be prioritized for hub investment or carrier changes?
+Can shipments with high delay risk be identified at booking time?
+3. Required Deliverables
+Geospatial Analysis
+Root Cause Analysis
+At least 3 Actionable Business Recommendations
+Interactive Power BI Dashboard with Region-to-Shipment Drill-through
+4. Tools
+Excel / Power Query
+SQL
+Power BI / DAX
+GitHub
+5. Expected Business Outcome
+Develop data-backed recommendations to improve delivery reliability, increase OTIF by at least 5 percentage points in the next quarter, and improve transportation cost efficiency.
 
+6. Data Integrity
+
+Original data, externally sourced data, and simulated data must be clearly distinguished. Missing values and assumptions must be documented. No simulated values may be presented as actual operational results.
